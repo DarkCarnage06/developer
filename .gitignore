@@ -1,0 +1,15 @@
+# Ignore downloaded archives and temporary files
+latest.zip
+php-portable.zip
+sqlite-integration.zip
+php-download-test.html
+
+# Ignore the portable PHP runtime and local database files
+php/
+wordpress/wp-content/database/
+wordpress/wp-content/database/*
+.ht.sqlite
+
+# Ignore generated system files
+.DS_Store
+Thumbs.db
